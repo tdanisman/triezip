@@ -94,11 +94,15 @@ def t_single():
 
 
 def t_parallel(z):
+    gz = {r["dataset"]: r for r in load("text_gzip24.jsonl") + load("dna_gzip.jsonl")
+          if r.get("method") == "gzip-ncd-c" and r.get("threads") == 24 and r.get("test") == "test_s1000"}
     out = []
     for d in ALL:
         r = z[d]
-        out.append(f"{NAME[d]} & {r['qf_sec']:.2f} & {r['bfea_sec']:.2f} & {r['speedup_qf_vs_bfea']:.1f} & "
-                   f"{r['qf_doc_eval_ratio']:.1e} & {'yes' if r['exact_qf_vs_bfea'] else 'NO'} \\\\".replace("e-0", "e-"))
+        g = gz[d]["gzip_sec"]
+        out.append(f"{NAME[d]} & {r['qf_sec']:.2f} & {r['bfea_sec']:.2f} & {g:,.0f} & {r['speedup_qf_vs_bfea']:.1f} & "
+                   f"{g / r['qf_sec']:.0f} & {r['qf_doc_eval_ratio']:.1e} & {'yes' if r['exact_qf_vs_bfea'] else 'NO'} \\\\"
+                   .replace("e-0", "e-").replace(",", "{,}"))
         if d == TEXT[-1]:
             out.append("\\midrule")
     write("parallel", out)

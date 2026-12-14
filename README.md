@@ -117,19 +117,21 @@ write the tables to `paper/tables/` and the figures to `paper/figures/`.
 |---|---|---|
 | Table: datasets | `datasets.tex` | data files and the 1,000-query logs |
 | Table: single-thread timings | `single.tex` | `single_rep`, `dna_single`, `single_rule` |
-| Table: 24 threads | `parallel.tex` | `s1000`, `large`, `large2`, `dna`, `rule_s1000` |
-| Table: metric trees | `trees.tex` | `vp`, `dna_vp` |
+| Table: 24 threads | `parallel.tex` | `s1000`, `large`, `large2`, `dna`, `rule_s1000`, `text_gzip24`, `dna_gzip` |
+| Text: metric trees | `trees.tex` | `vp`, `dna_vp` |
 | Table: bound tightness | `tight.tex` | `tightness` |
-| Table: effect of k and memory | `ksweep.tex` | `ksweep` |
+| Text: effect of k and memory | `ksweep.tex` | `ksweep` |
 | Table: Q ablation | `qabl.tex` | `ablation`, `dna_ablation` |
-| Table: document weights | `weights.tex` | `val_weights` |
+| Text: document weights | `weights.tex` | `val_weights` |
 | Table: accuracy | `accuracy.tex` | 1,000-query logs, `vp`, `tfidf`, `dna_*`, C++ gzip lists |
 | Table: significance tests | `stats.tex` | `stats.json` (from `stats_tests.py`) |
-| Table: few-shot | `fewshot.tex` | `fewshot` |
+| Text: few-shot | `fewshot.tex` | `fewshot` |
 | Fig.: single-thread speed | `speed.pdf` | as `single.tex` |
-| Fig.: 24 threads | `parallel.pdf` | as `parallel.tex`, `text_gzip24`, `dna_gzip` |
-| Fig.: Q depth | `qdepth.pdf` | `ablation`, `dna_ablation` |
+| Not in the paper | `parallel.pdf` | as `parallel.tex` |
+| Not in the paper | `qdepth.pdf` | `ablation`, `dna_ablation` |
 | Fig.: accuracy vs. speed | `tradeoff.pdf` | 1,000-query logs, `text_gzip24`, `dna_gzip`, `stats.json` |
+
+Rows marked "Text" are tables that the paper summarizes in its text instead of printing.
 
 The accuracy table and the significance tests also read the neighbour lists that
 the runs write to `data/<name>/out/`, so they need the experiments to have been run.
