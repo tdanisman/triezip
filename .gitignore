@@ -1,0 +1,17 @@
+# Whitelist: only the code, scripts and result logs go into the repository.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build.bat
+!/src/
+!/py/
+!/third_party/
+!/results/
+
+# Never commit
+__pycache__/
+*.pyc
+*.log
+*.obj
+*.exe

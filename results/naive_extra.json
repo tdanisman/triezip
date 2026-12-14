@@ -1,0 +1,27 @@
+{
+ "r8": {
+  "file": "qf4_log2max_test_s1000.qf.txt",
+  "pairs": 130,
+  "ok": true
+ },
+ "ohsumed": {
+  "file": "qf4_log2max_test_s1000.qf.txt",
+  "pairs": 130,
+  "ok": true
+ },
+ "20ng": {
+  "file": "qf4_log2max_test_s1000.qf.txt",
+  "pairs": 130,
+  "ok": true
+ },
+ "swahili": {
+  "file": "qf4_log2max_test_s1000.qf.txt",
+  "pairs": 130,
+  "ok": true
+ },
+ "ag": {
+  "file": "qf4_log2max_test_s1000.qf.txt",
+  "pairs": 130,
+  "ok": true
+ }
+}

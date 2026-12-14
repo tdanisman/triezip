@@ -1,0 +1,9 @@
+{"dataset": "r8", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 7.4, "cpu_sec": 130.7, "procs": 20, "acc@1": 0.917, "acc@3": 0.92, "acc@5": 0.935, "acc@10": 0.935}
+{"dataset": "ohsumed", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 8.9, "cpu_sec": 159.8, "procs": 20, "acc@1": 0.382, "acc@3": 0.397, "acc@5": 0.421, "acc@10": 0.416}
+{"dataset": "kinnews_dedup", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 39.1, "cpu_sec": 745.5, "procs": 20, "acc@1": 0.702, "acc@3": 0.739, "acc@5": 0.746, "acc@10": 0.735}
+{"dataset": "20ng", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 49.3, "cpu_sec": 777.5, "procs": 20, "acc@1": 0.332, "acc@3": 0.33, "acc@5": 0.352, "acc@10": 0.37}
+{"dataset": "swahili", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 126.8, "cpu_sec": 2236.7, "procs": 20, "acc@1": 0.834, "acc@3": 0.877, "acc@5": 0.879, "acc@10": 0.889}
+{"dataset": "ag", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 88.8, "cpu_sec": 2039.1, "procs": 24, "acc@1": 0.868, "acc@3": 0.887, "acc@5": 0.892, "acc@10": 0.897}
+{"dataset": "kinnews", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 56.1, "cpu_sec": 1276.1, "procs": 24, "acc@1": 0.82, "acc@3": 0.827, "acc@5": 0.829, "acc@10": 0.822}
+{"dataset": "dbpedia", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 496.9, "cpu_sec": 11464.8, "procs": 24, "acc@1": 0.942, "acc@3": 0.952, "acc@5": 0.959, "acc@10": 0.955}
+{"dataset": "yahoo", "test": "test_s1000", "method": "gzip-ncd", "n_query": 1000, "wall_sec": 1729.8, "cpu_sec": 38054.2, "procs": 24, "acc@1": 0.481, "acc@3": 0.504, "acc@5": 0.54, "acc@10": 0.557}

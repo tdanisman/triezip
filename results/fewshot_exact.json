@@ -1,0 +1,609 @@
+{
+ "summary": {
+  "runs": 120,
+  "all_exact": true,
+  "failed": []
+ },
+ "runs": [
+  {
+   "set": "ag/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "ag/m5_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "dbpedia/m5_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "kinnews_dedup/m5_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "r8/m5_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "swahili/m5_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m100_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m100_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m100_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m100_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m100_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m10_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m10_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m10_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m10_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m10_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m50_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m50_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m50_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m50_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m50_r4",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m5_r0",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m5_r1",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m5_r2",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m5_r3",
+   "k": 10,
+   "exact": true
+  },
+  {
+   "set": "yahoo/m5_r4",
+   "k": 10,
+   "exact": true
+  }
+ ]
+}
