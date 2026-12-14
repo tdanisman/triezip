@@ -9,7 +9,11 @@
 // Usage: vpknn train.bin query.bin k out_prefix --dist lzjd|ncd [--bf] [--vp] [--leaf L]
 //              [--threads T] [--seed S]
 // Writes out_prefix.<dist>_bf.txt / .<dist>_vp.txt ("%.17g %d" pairs) and key=value stats.
+#ifdef _WIN32
 #include <windows.h>
+#else
+#include <dlfcn.h>
+#endif
 #include <omp.h>
 #include <zlib.h>
 
@@ -57,17 +61,24 @@ static pDeflateReset zReset;
 static pDeflateBound zBound;
 
 static void loadZlib() {
+#ifdef _WIN32
     char path[MAX_PATH];
     GetModuleFileNameA(NULL, path, MAX_PATH);
     string p(path);
     p = p.substr(0, p.find_last_of("\\/") + 1) + "zlib1.dll";
     HMODULE h = LoadLibraryA(p.c_str());
+#define ZSYM(name) GetProcAddress(h, name)
+#else
+    string p = "libz.so.1";  // the system zlib
+    void* h = dlopen(p.c_str(), RTLD_NOW);
+#define ZSYM(name) dlsym(h, name)
+#endif
     if (!h) { fprintf(stderr, "cannot load %s\n", p.c_str()); exit(1); }
-    zInit2 = (pDeflateInit2)GetProcAddress(h, "deflateInit2_");
-    zDeflate = (pDeflate)GetProcAddress(h, "deflate");
-    zEnd = (pDeflateEnd)GetProcAddress(h, "deflateEnd");
-    zReset = (pDeflateReset)GetProcAddress(h, "deflateReset");
-    zBound = (pDeflateBound)GetProcAddress(h, "deflateBound");
+    zInit2 = (pDeflateInit2)ZSYM("deflateInit2_");
+    zDeflate = (pDeflate)ZSYM("deflate");
+    zEnd = (pDeflateEnd)ZSYM("deflateEnd");
+    zReset = (pDeflateReset)ZSYM("deflateReset");
+    zBound = (pDeflateBound)ZSYM("deflateBound");
 }
 
 struct Gz {

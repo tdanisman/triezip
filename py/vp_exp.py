@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from common import ROOT, knn_vote, parse_stats, read_results
+from common import ROOT, exe, knn_vote, parse_stats, read_results
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
     data = Path(a.data)
     out = data / "out" / f"vp_{a.test}_t{a.threads}"
     out.parent.mkdir(parents=True, exist_ok=True)
-    cmd = [str(ROOT / "bin" / "vpknn.exe"), str(data / "train.bin"), str(data / f"{a.test}.bin"), str(a.k), str(out),
+    cmd = [str(exe("vpknn")), str(data / "train.bin"), str(data / f"{a.test}.bin"), str(a.k), str(out),
            "--dist", a.dist, "--vp", "--leaf", str(a.leaf), "--threads", str(a.threads)]
     cmd += [] if a.no_bf else ["--bf"]
     p = subprocess.run(cmd, capture_output=True, text=True, check=True)

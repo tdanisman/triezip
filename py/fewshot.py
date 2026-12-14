@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from common import ROOT, knn_vote, read_docs, read_results, write_docs
+from common import ROOT, exe, knn_vote, read_docs, read_results, write_docs
 
 
 def main():
@@ -50,7 +50,7 @@ def main():
                                check=True, capture_output=True)
                 # gzip-NCD
                 out = d / "gzip"
-                subprocess.run([str(ROOT / "bin" / "ncdknn.exe"), str(d / "train.bin"), str(d / "test_s1000.bin"),
+                subprocess.run([str(exe("ncdknn")), str(d / "train.bin"), str(d / "test_s1000.bin"),
                                 str(k), str(out), "--threads", str(a.threads)], check=True, capture_output=True)
                 dist, idx = read_results(f"{out}.gzip.txt")
                 rep = dict(tag, method="gzip-ncd-c")

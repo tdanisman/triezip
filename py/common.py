@@ -1,11 +1,19 @@
-"""Shared I/O helpers for the ZM-tree experiments."""
+"""Shared I/O helpers for the experiments."""
+import os
 import struct
 from pathlib import Path
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-BIN = ROOT / "bin" / "zmknn.exe"
+
+
+def exe(name):
+    """Path of a compiled program in bin/ (name.exe on Windows, name elsewhere)."""
+    return ROOT / "bin" / (name + (".exe" if os.name == "nt" else ""))
+
+
+BIN = exe("zmknn")
 
 
 def write_docs(path, docs):

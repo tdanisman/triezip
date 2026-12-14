@@ -94,6 +94,7 @@ def main():
                    f"{100 * (r['zm'] - r['lzjd']):+.1f} & {l[0]} / {l[1]} & {fmt(r['zm_vs_lzjd_holm'])} \\\\")
         if r["dataset"] == TEXT[-1]:
             out.append("\\midrule")
+    (ROOT / "paper" / "tables").mkdir(parents=True, exist_ok=True)
     (ROOT / "paper" / "tables" / "stats.tex").write_text("\n".join(out) + "\n", encoding="utf-8")
     for r in rows:
         print(f"{r['dataset']:14s} zm {r['zm']:.3f} ({r['zm_logged']:.3f})  gzip {r['gzip']:.3f} ({r['gzip_logged']:.3f})  "

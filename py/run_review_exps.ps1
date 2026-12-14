@@ -2,7 +2,7 @@
 # k sweep runs last and alone so that its timings are not disturbed.
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
-$log = "..\results\review_exps.log"
+$log = "../results/review_exps.log"
 "start $(Get-Date -Format s)" | Out-File -Append -Encoding utf8 $log
 python tightness.py *>> $log; if (-not $?) { throw "tightness failed" }
 python fewshot_exact.py *>> $log; if (-not $?) { throw "fewshot_exact failed" }

@@ -7,7 +7,7 @@ import subprocess
 
 import numpy as np
 
-from common import ROOT, knn_vote, parse_stats, read_docs, read_results
+from common import ROOT, exe, knn_vote, parse_stats, read_docs, read_results
 
 
 def main():
@@ -19,7 +19,7 @@ def main():
     ap.add_argument("--threads", type=int, default=24)
     a = ap.parse_args()
     out = f"{a.data}/c_{a.test}"
-    p = subprocess.run([str(ROOT / "bin" / "ncdknn.exe"), f"{a.data}/train.bin", f"{a.data}/{a.test}.bin",
+    p = subprocess.run([str(exe("ncdknn")), f"{a.data}/train.bin", f"{a.data}/{a.test}.bin",
                         str(a.k), out, "--threads", str(a.threads)], capture_output=True, text=True, check=True)
     st = parse_stats(p.stdout)
     dist, idx = read_results(out + ".gzip.txt")

@@ -38,6 +38,13 @@ static double peakMB() {
     if (!GetProcessMemoryInfo(GetCurrentProcess(), &pmc, sizeof(pmc))) return -1;
     return pmc.PeakWorkingSetSize / 1048576.0;
 }
+#elif defined(__linux__)
+#include <sys/resource.h>
+static double peakMB() {
+    struct rusage ru;
+    if (getrusage(RUSAGE_SELF, &ru)) return -1;
+    return ru.ru_maxrss / 1024.0;  // ru_maxrss is in KiB on Linux
+}
 #else
 static double peakMB() { return -1; }
 #endif

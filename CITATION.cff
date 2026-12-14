@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TRIEZIP: exact k-nearest-neighbour search under the Ziv-Merhav compression distance"
+type: software
+authors:
+  - family-names: "Danışman"
+    given-names: "Taner"
+    affiliation: "Akdeniz University"
+repository-code: "https://github.com/tdanisman/triezip"
+license: MIT
+keywords:
+  - compression-based classification
+  - Ziv-Merhav cross-parsing
+  - exact k-nearest-neighbour search
+  - q-gram index

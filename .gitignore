@@ -4,6 +4,9 @@
 !/README.md
 !/LICENSE
 !/build.bat
+!/Makefile
+!/requirements.txt
+!/CITATION.cff
 !/src/
 !/py/
 !/third_party/

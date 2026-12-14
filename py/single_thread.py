@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from common import ROOT, parse_stats, read_docs, write_docs
+from common import ROOT, exe, parse_stats, read_docs, write_docs
 
 DEFAULT = {"r8": 100, "ohsumed": 100, "20ng": 100, "kinnews_dedup": 100, "swahili": 100, "ag": 100,
            "dbpedia": 100, "yahoo": 50}
@@ -58,7 +58,7 @@ def main():
         if a.skip_gzip:
             continue
         out = data / "out" / f"gzipc_{stem}"
-        p = subprocess.run([str(ROOT / "bin" / "ncdknn.exe"), str(data / "train.bin"), str(data / f"{stem}.bin"),
+        p = subprocess.run([str(exe("ncdknn")), str(data / "train.bin"), str(data / f"{stem}.bin"),
                             "10", str(out), "--threads", "1"], capture_output=True, text=True, check=True)
         st = parse_stats(p.stdout)
         rep = {"dataset": name, "test": stem, "method": "gzip-ncd-c", "threads": 1, "n_query": st["n_query"],

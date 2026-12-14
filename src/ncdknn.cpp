@@ -7,7 +7,11 @@
 //
 // Usage: ncdknn train.bin query.bin k out_prefix [--threads T] [--level L]
 // Writes out_prefix.gzip.txt ("%.17g %d" pairs per query) and prints key=value stats.
+#ifdef _WIN32
 #include <windows.h>
+#else
+#include <dlfcn.h>
+#endif
 #include <omp.h>
 #include <zlib.h>
 
@@ -36,18 +40,25 @@ static pDeflateBound zBound;
 static pZlibVersion zVersion;
 
 static void loadZlib() {
+#ifdef _WIN32
     char path[MAX_PATH];
     GetModuleFileNameA(NULL, path, MAX_PATH);
     string p(path);
     p = p.substr(0, p.find_last_of("\\/") + 1) + "zlib1.dll";
     HMODULE h = LoadLibraryA(p.c_str());
+#define ZSYM(name) GetProcAddress(h, name)
+#else
+    string p = "libz.so.1";  // the system zlib
+    void* h = dlopen(p.c_str(), RTLD_NOW);
+#define ZSYM(name) dlsym(h, name)
+#endif
     if (!h) { fprintf(stderr, "cannot load %s\n", p.c_str()); exit(1); }
-    zInit2 = (pDeflateInit2)GetProcAddress(h, "deflateInit2_");
-    zDeflate = (pDeflate)GetProcAddress(h, "deflate");
-    zEnd = (pDeflateEnd)GetProcAddress(h, "deflateEnd");
-    zReset = (pDeflateReset)GetProcAddress(h, "deflateReset");
-    zBound = (pDeflateBound)GetProcAddress(h, "deflateBound");
-    zVersion = (pZlibVersion)GetProcAddress(h, "zlibVersion");
+    zInit2 = (pDeflateInit2)ZSYM("deflateInit2_");
+    zDeflate = (pDeflate)ZSYM("deflate");
+    zEnd = (pDeflateEnd)ZSYM("deflateEnd");
+    zReset = (pDeflateReset)ZSYM("deflateReset");
+    zBound = (pDeflateBound)ZSYM("deflateBound");
+    zVersion = (pZlibVersion)ZSYM("zlibVersion");
     if (!zInit2 || !zDeflate || !zEnd || !zReset || !zBound || !zVersion) {
         fprintf(stderr, "missing zlib symbols\n");
         exit(1);

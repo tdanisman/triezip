@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from common import ROOT, knn_vote, parse_stats, read_results
+from common import ROOT, exe, knn_vote, parse_stats, read_results
 
 
 def main():
@@ -21,7 +21,7 @@ def main():
     data = Path(a.data)
     out = data / "out" / f"gzipc_{a.test}_t{a.threads}"
     out.parent.mkdir(parents=True, exist_ok=True)
-    p = subprocess.run([str(ROOT / "bin" / "ncdknn.exe"), str(data / "train.bin"), str(data / f"{a.test}.bin"),
+    p = subprocess.run([str(exe("ncdknn")), str(data / "train.bin"), str(data / f"{a.test}.bin"),
                         str(a.k), str(out), "--threads", str(a.threads)], capture_output=True, text=True, check=True)
     st = parse_stats(p.stdout)
     dist, idx = read_results(f"{out}.gzip.txt")
